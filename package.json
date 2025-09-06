@@ -1,0 +1,12 @@
+{
+  "name": "glass-doctor-sales-coach-pro",
+  "version": "3.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npx serve public -l 3000",
+    "build": "echo \"No build step required\""
+  },
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
